@@ -46,28 +46,6 @@ Currently working on:
 
 ---
 
-## GitHub Activity
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbolfazlPanahiazar&theme=github-compact&hide_border=true" />
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/AbolfazlPanahiazar/AbolfazlPanahiazar/output/github-contribution-grid-snake.svg" />
-
-</div>
-
----
-
 ## Connect
 
 <div align="center">
